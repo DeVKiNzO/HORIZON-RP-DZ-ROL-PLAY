@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HORIZON RP | Official Website</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090713;
+    color: white;
+    font-family: 'Cairo', sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #100b20;
+    border-bottom: 1px solid #6d28d9;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    color: #a855f7;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #c084fc;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background:
+    radial-gradient(ellipse at center, #48207855, transparent 65%),
+    linear-gradient(135deg,#090713,#180d2c);
+}
+
+.hero h1 {
+    font-size: clamp(45px, 9vw, 85px);
+    font-weight: 900;
+    color: #c084fc;
+    text-shadow: 0 0 30px #9333ea;
+}
+
+.hero p {
+    color: #c4b5fd;
+    font-size: 18px;
+    margin: 15px 0 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 30px;
+    background: #9333ea;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+    border: 1px solid #c084fc;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    background: #7e22ce;
+    box-shadow: 0 0 25px #9333ea;
+}
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.title {
+    color: #c084fc;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #171126;
+    border: 1px solid #55218a;
+    border-radius: 15px;
+    padding: 30px 20px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #c084fc;
+    box-shadow: 0 0 20px #9333ea44;
+}
+
+.card h3 {
+    color: #c084fc;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #c4b5fd;
+}
+
+.about {
+    background: #100b20;
+}
+
+footer {
+    background: #080510;
+    padding: 30px;
+    text-align: center;
+    color: #a78bfa;
+    border-top: 1px solid #55218a;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+    nav a {
+        margin: 0 5px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">HORIZON RP</div>
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#about">من نحن</a>
+        <a href="#features">المميزات</a>
+        <a href="#join">انضم إلينا</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>HORIZON RP</h1>
+    <p>عالم جديد، حياة جديدة، وقصة أنت من يصنعها.</p>
+    <a href="#join" class="btn">اكتشف المدينة</a>
+</div>
+
+<section class="about" id="about">
+    <h2 class="title">من نحن؟</h2>
+    <p>
+        مرحباً بك في HORIZON RP
+        <br>
+        مجتمع يجمع عشاق Roleplay في عالم مليء
+        بالتحديات والمغامرات والفرص.
+        <br>
+        اصنع شخصيتك واكتب قصتك الخاصة!
+    </p>
+</section>
+
+<section id="features">
+    <h2 class="title">مميزاتنا</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>🎭 Roleplay</h3>
+            <p>عش تجربة حياة واقعية داخل المدينة.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚔 Police</h3>
+            <p>انضم إلى الشرطة واحمِ المدينة.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏎️ Cars</h3>
+            <p>اكتشف عالم السيارات والسباقات.</p>
+        </div>
+
+        <div class="card">
+            <h3>👥 Community</h3>
+            <p>تعرف على لاعبين واصنع صداقات جديدة.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="join">
+    <h2 class="title">انضم إلى HORIZON</h2>
+    <p>مكانك معنا، وقصتك تبدأ الآن!</p>
+    <br>
+    <a class="btn" href="https://discord.com/" target="_blank">
+        JOIN OUR DISCORD
+    </a>
+</section>
+
+<footer>
+    <h3>HORIZON RP</h3>
+    <p>© 2026 HORIZON RP - All Rights Reserved</p>
+    <p>Designed with 💜</p>
+</footer>
+
+</body>
+</html>
